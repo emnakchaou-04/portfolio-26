@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz Informatique - Emna Kchaou</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-content">
+        <h1>Emna Kchaou</h1>
+        <p class="subtitle">Étudiante en Génie Informatique</p>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="parcours.html">Parcours</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="experiences.html">Expériences</a></li>
+          <li><a href="matieres.html">Matières</a></li>
+          <li><a href="passions.html">Passions</a></li>
+          <li><a href="quiz.html" class="active">Quiz</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="temoignage.html">Témoignage IIT</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <section>
+        <h2>Quiz</h2>
+        <p style="color: var(--text-light); margin-bottom: 2rem">
+          Testez vos connaissances en développement web avec ce quiz de 12
+          questions !
+        </p>
+
+        <form id="quiz-form" class="quiz-container">
+          <!-- Question 1 -->
+          <div class="quiz-question" data-correct="a">
+            <h3><span>Q1</span> Que signifie "URL" sur Internet ?</h3>
+            <div class="quiz-options">
+              <label class="quiz-option">
+                <input type="radio" name="q1" value="a" /> Uniform Resource
+                Locator
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="q1" value="b" /> User Registered Login
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="q1" value="c" /> Universal Reference
+                Link
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="q1" value="d" /> Unreadable Resource
+                List
+              </label>
+            </div>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="quiz-question" data-correct="c">
+            <h3>
+              <span>Q2</span> Quel langage est utilisé pour styliser les pages
+              web ?
+            </h3>
+            <div class="quiz-options">
+              <label class="quiz-option">
+                <input type="radio" name="q2" value="a" /> Python
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="q2" value="b" /> Java
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="q2" value="c" /> CSS
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="q2" value="d" /> SQL
+              </label>
+            </div>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="quiz-question" data-correct="b">
+            <h3>
+              <span>Q3</span> Quelle est la fonction principale d’un serveur web
+              ?
+            </h3>
+            <div class="quiz-options">
+              <label class="quiz-option">
+                <input type="radio" name="q3" value="a" /> Créer des graphiques
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="q3" value="b" /> Héberger et fournir
+                des pages web
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="q3" value="c" /> Envoyer des e-mails
+                automatiquement
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="q3" value="d" /> Compiler des
+                programmes
+              </label>
+            </div>
+          </div>
+          <!-- Question 4 -->
+          <div class="quiz-question" data-correct="d">
+            <h3>
+              <span>Q4</span> Quelle est la bonne pratique pour créer un mot de
+              passe sécurisé ?
+            </h3>
+            <div class="quiz-options">
+              <label class="quiz-option">
+                <input type="radio" name="q4" value="a" /> Utiliser "123456"
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="q4" value="b" /> Utiliser son prénom
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="q4" value="c" /> Le même mot de passe
+                pour tous les sites
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="q4" value="d" /> Mélanger lettres,
+                chiffres et symboles
+              </label>
+            </div>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="quiz-question" data-correct="a">
+            <h3>
+              <span>Q5</span> Quel périphérique est essentiel pour entrer des
+              données dans un ordinateur ?
+            </h3>
+            <div class="quiz-options">
+              <label class="quiz-option">
+                <input type="radio" name="q5" value="a" /> Clavier
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="q5" value="b" /> Écran
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="q5" value="c" /> Haut-parleur
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="q5" value="d" /> Souris uniquement
+              </label>
+            </div>
+          </div>
+
+          <div class="quiz-question" data-correct="c">
+            <h3><span>Q6</span> Qu’est-ce qu’un "cloud" informatique ? ☁️</h3>
+            <div class="quiz-options">
+              <label class="quiz-option">
+                <input type="radio" name="q6" value="a" /> Un nouveau langage de
+                programmation
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="q6" value="b" /> Un type d’ordinateur
+                portable
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="q6" value="c" /> Un service de
+                stockage et de calcul en ligne
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="q6" value="d" /> Un système
+                d’exploitation
+              </label>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-submit">
+            Valider mes réponses
+          </button>
+        </form>
+
+        <div id="quiz-result" class="quiz-result">
+          <h3>Résultat</h3>
+          <p class="quiz-score" id="score"></p>
+          <p class="quiz-message" id="message"></p>
+          <div class="answers-list">
+            <h4>Réponses correctes :</h4>
+            <ul id="correct-answers"></ul>
+          </div>
+          <button
+            class="btn btn-primary"
+            onclick="resetQuiz()"
+            style="margin-top: 1rem"
+          >
+            Recommencer le quiz
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        &copy; 2026 - Emna Kchaou | <a href="index.html">Retour à l'accueil</a>
+      </p>
+      <p>
+        Site hébergé sur GitHub Pages :
+        <a
+          href="https://github.com/emnakchaou-04/portfolio-26.git"
+          target="_blank"
+        >
+          Voir le site en ligne
+        </a>
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
